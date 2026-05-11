@@ -1,0 +1,230 @@
+{
+  "heading": "G6_Conjunction(MCQs)",
+  "topics": [
+    {
+      "heading": "Conjunction(MCQs)",
+      "questions": [
+  
+  {
+    "questionNo": 1,
+    "question": ["Which conjunction is used to show addition in a sentence?"],
+    "options": [
+      { "text": "But" },
+      { "text": "Or" },
+      { "text": "And" },
+      { "text": "Yet" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": ["Fill in the blank with the correct subordinating conjunction: _____ we arrive early, we'll get good seats."],
+    "options": [
+      { "text": "If" },
+      { "text": "And" },
+      { "text": "But" },
+      { "text": "Or" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 3,
+    "question": ["Which of these is a correlative conjunction pair?"],
+    "options": [
+      { "text": "Because/since" },
+      { "text": "Not only/but also" },
+      { "text": "When/while" },
+      { "text": "None of the above" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["What type of conjunction is \"unless\"?"],
+    "options": [
+      { "text": "Coordinating" },
+      { "text": "Subordinating" },
+      { "text": "Correlative" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": ["Fill in the blank with the correct coordinating conjunction: I wanted to go swimming, _____ the pool was closed."],
+    "options": [
+      { "text": "and" },
+      { "text": "but" },
+      { "text": "or" },
+      { "text": "so" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": ["Which conjunction pair is used to present two negative options?"],
+    "options": [
+      { "text": "Either/or" },
+      { "text": "Both/and" },
+      { "text": "Whether/or" },
+      { "text": "Neither/nor" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 7,
+    "question": ["What type of conjunction is used in this sentence: \"As soon as the bell rings, we can leave.\"?"],
+    "options": [
+      { "text": "Coordinating" },
+      { "text": "Subordinating" },
+      { "text": "Correlative" },
+      { "text": "None of the above" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["Which of these is not a coordinating conjunction?"],
+    "options": [
+      { "text": "For" },
+      { "text": "Nor" },
+      { "text": "Yet" },
+      { "text": "Because" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": ["What type of conjunction is \"yet\"?"],
+    "options": [
+      { "text": "Coordinating" },
+      { "text": "Subordinating" },
+      { "text": "Correlative" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": ["Which of these conjunction pairs is used to present alternatives?"],
+    "options": [
+      { "text": "Both/and" },
+      { "text": "Whether/or" },
+      { "text": "Neither/nor" },
+      { "text": "Not only/but also" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["What type of conjunction is used in this sentence: \"I'll bring either pizza or salad to the party.\"?"],
+    "options": [
+      { "text": "Coordinating" },
+      { "text": "Subordinating" },
+      { "text": "Correlative" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": ["Fill in the blank with the correct coordinating conjunction: The movie was long _____ interesting."],
+    "options": [
+      { "text": "yet" },
+      { "text": "and" },
+      { "text": "nor" },
+      { "text": "for" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": ["What type of conjunction is \"in order that\"?"],
+    "options": [
+      { "text": "Coordinating" },
+      { "text": "Subordinating" },
+      { "text": "Correlative" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": ["Which of these is not a correlative conjunction pair?"],
+    "options": [
+      { "text": "Not only/but also" },
+      { "text": "Either/or" },
+      { "text": "Both/and" },
+      { "text": "When/then" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": ["Fill in the blank with the correct subordinating conjunction: _____ it was raining, we still went for a walk."],
+    "options": [
+      { "text": "Even though" },
+      { "text": "And" },
+      { "text": "But" },
+      { "text": "Or" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": ["Which conjunction is used to show cause and effect?"],
+    "options": [
+      { "text": "And" },
+      { "text": "But" },
+      { "text": "Or" },
+      { "text": "Therefore" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 17,
+    "question": ["What type of conjunction is \"nor\"?"],
+    "options": [
+      { "text": "Coordinating" },
+      { "text": "Subordinating" },
+      { "text": "Correlative" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": ["Fill in the blank with the correct correlative conjunction: She is _____ intelligent _____ hardworking."],
+    "options": [
+      { "text": "either/or" },
+      { "text": "neither/nor" },
+      { "text": "not only/but also" },
+      { "text": "none of the above" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": ["What does the word extravagant mean?"],
+    "options": [
+      { "text": "Simple and ordinary" },
+      { "text": "Very expensive or showy" },
+      { "text": "Small and cheap" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": ["Choose the correct sentence using the word accommodations."],
+    "options": [
+      { "text": "The hotel provides comfortable accommodations for all its guests." },
+      { "text": "He accommodations his toys in the cupboard." },
+      { "text": "The school was going through an accommodations phase." }
+    ],
+    "answer": 0
+  }
+
+
+]
+
+
+
+
+    }
+  ]
+}
